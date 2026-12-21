@@ -8,9 +8,9 @@ abstract class Animal {
   }
 }
 
-// Subclass (inherit from Animal)
+// Sub class (inherit from Animal)
 class Pig extends Animal {
   public void animalSound() {
-    // The body of animalSound() is provided here
+    // The body  of animalSound() is provided here
     System.out.println("The p.  ig says: wee wee");
 System.out.println("The p.  ig says: wee wee");
